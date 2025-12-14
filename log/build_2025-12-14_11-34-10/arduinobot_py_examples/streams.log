@@ -1,0 +1,32 @@
+[1.658s] Invoking command in '/home/greg/aurduinobot_ws/src/arduinobot_py_examples': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/greg/aurduinobot_ws/build/arduinobot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduinobot_py_examples build --build-base /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build install --record /home/greg/aurduinobot_ws/build/arduinobot_py_examples/install.log --single-version-externally-managed install_data
+[2.128s] running egg_info
+[2.129s] creating ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info
+[2.162s] writing ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/PKG-INFO
+[2.163s] writing dependency_links to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/dependency_links.txt
+[2.163s] writing requirements to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/requires.txt
+[2.163s] writing top-level names to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/top_level.txt
+[2.163s] writing manifest file '../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/SOURCES.txt'
+[2.237s] reading manifest file '../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/SOURCES.txt'
+[2.239s] writing manifest file '../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/SOURCES.txt'
+[2.239s] running build
+[2.239s] running build_py
+[2.239s] creating /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build
+[2.240s] creating /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build/lib
+[2.240s] creating /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build/lib/arduinobot_py_examples
+[2.240s] copying arduinobot_py_examples/__init__.py -> /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build/lib/arduinobot_py_examples
+[2.240s] running install
+[2.249s] running install_lib
+[2.281s] creating /home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples
+[2.281s] copying /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build/lib/arduinobot_py_examples/__init__.py -> /home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples
+[2.281s] byte-compiling /home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples/__init__.py to __init__.cpython-312.pyc
+[2.282s] running install_data
+[2.282s] creating /home/greg/aurduinobot_ws/install/arduinobot_py_examples/share/ament_index
+[2.282s] creating /home/greg/aurduinobot_ws/install/arduinobot_py_examples/share/ament_index/resource_index
+[2.283s] creating /home/greg/aurduinobot_ws/install/arduinobot_py_examples/share/ament_index/resource_index/packages
+[2.283s] copying resource/arduinobot_py_examples -> /home/greg/aurduinobot_ws/install/arduinobot_py_examples/share/ament_index/resource_index/packages
+[2.283s] copying package.xml -> /home/greg/aurduinobot_ws/install/arduinobot_py_examples/share/arduinobot_py_examples
+[2.283s] running install_egg_info
+[2.326s] Copying ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info to /home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples-0.0.0-py3.12.egg-info
+[2.327s] running install_scripts
+[2.557s] writing list of installed files to '/home/greg/aurduinobot_ws/build/arduinobot_py_examples/install.log'
+[2.606s] Invoked command in '/home/greg/aurduinobot_ws/src/arduinobot_py_examples' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/greg/aurduinobot_ws/build/arduinobot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/greg/aurduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduinobot_py_examples build --build-base /home/greg/aurduinobot_ws/build/arduinobot_py_examples/build install --record /home/greg/aurduinobot_ws/build/arduinobot_py_examples/install.log --single-version-externally-managed install_data
